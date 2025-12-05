@@ -1,0 +1,19 @@
+[theme]
+name = "Moonlight"
+author = "Auth P"
+version = "1.0.0"
+description = "A colorscheme based on the painting Dresden by Moonlight"
+homepage = "https://github.com/auth-xyz/neosleek-theme"
+
+variants = ["dark"]
+files = ["moonlight.toml"]
+
+targets = [
+    "waybar",
+    "hyprland",
+    "kitty",
+    "rofi",
+    "dunst",
+]
+
+
